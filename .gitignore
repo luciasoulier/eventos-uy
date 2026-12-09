@@ -1,0 +1,20 @@
+# Compilación
+target/
+bin/
+build/
+*.class
+
+# IDEs
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Imágenes que se suben mientras la aplicación está en uso (se guardan como <uuid>_<nombre>)
+servidor-central/files/*-*-*-*-*_*

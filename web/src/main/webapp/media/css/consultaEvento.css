@@ -1,0 +1,175 @@
+.contenedor-evento {
+  	margin: 35px auto;
+  	max-width: 1000px;
+}
+
+
+.panel-datos {
+  	display: flex;
+  	align-items: flex-start;
+  	background-color: #f8f8f8;
+  	border: 1px solid #ddd;
+  	border-radius: 8px;
+  	padding: 20px;
+  	margin-bottom: 30px;
+  	margin-right: 20px;
+}
+
+.panel-datos img {
+  	max-width: 60%;
+  	height: 250px;
+  	border-radius: 8px;
+  	margin-right: 20px;
+}
+
+.panel-datos .datos h2 {
+  	margin-top: 0;
+  	margin-bottom: 15px;
+  	color: #333;
+}
+
+.panel-datos .datos p {
+  	margin: 5px 0;
+}
+
+.panel-lista{
+	padding-right: 15px;
+	margin-bottom: 30px;
+}
+
+.grid-ediciones{
+	display: grid;
+  	grid-template-columns: repeat(4, 1fr);
+  	gap: 20px;
+}
+
+.card-img{
+	height: 150px;
+	width: auto;     
+  	object-fit: cover;
+  	overflow: hidden;
+}
+
+.card{
+  width: 200px;
+  height: 250px;
+  max-width: 100%;
+}
+
+.card-body {
+	height: 200px;
+}
+
+.panel-patrocinios {
+	background-color: #ffffff;
+  	border: 1px solid #ddd;
+  	border-radius: 8px;
+  	padding: 20px;
+  	margin-bottom: 20px;
+
+}
+
+.panel-lista h3 {
+  	margin-bottom: 20px;
+  	color: #444;
+}
+
+.panel-categorias li{
+	display: inline-block;
+	margin-right: 10px;
+	min-width: 100px;
+	list-style-type: none;
+	padding: 12px;
+	margin-bottom: 10px;
+	white-space: nowrap; 
+	border: 1px solid #ddd;
+	border-radius: 6px;
+	cursor: pointer;
+	transition: background-color 0.3s, transform 0.2s;
+	 overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.panel-categorias li:hover {
+  background-color: rgb(192, 192, 192);
+  transform: scale(1.02);
+}
+
+.grid-categorias {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.grid-categorias a {
+  color: #444;              
+  text-decoration: none;
+  justify-content: center;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+
+.grid-categorias li {
+  background-color: #f8f9fa; 
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 6px 12px;
+  display: inline-block;
+  max-width: 180px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: background-color 0.2s ease;
+}
+
+.grid-categorias a:hover {
+  color: rgb(0, 0, 0);
+}
+
+.btn-nueva-edicion {
+  color: #343a40;           
+  border: 1px solid #343a40; 
+  background-color: #f8f9fa;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-nueva-edicion:hover {
+	background-color: rgb(192, 192, 192);
+	transform: scale(1.02);
+}
+
+.btn-registrarse {
+	color: #0e3d69;
+}
+
+.btn-registrarse:hover {
+	color: #0e3d69;
+}
+
+.btn-outline-light:hover {
+  color: #0e3d69; 
+}
+	
+	.list-group-item.active {
+		background-color: #1f5a99;
+		border-color: white;
+		border-width: 1.5px;
+		color: white;
+	}
+	body {
+      background-color: #0e3d69;
+      display: flex;
+      flex-direction: column;
+    }
+    html, body {
+      height: 100%;
+    }
+
+    main {
+      flex: 1;
+      background-color: white;
+    }

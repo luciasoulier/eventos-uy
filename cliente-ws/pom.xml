@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>uy.eventos</groupId>
+    <artifactId>eventos-uy</artifactId>
+    <version>1.0.0</version>
+  </parent>
+
+  <artifactId>cliente-ws</artifactId>
+  <name>Cliente de los web services</name>
+  <description>Clases cliente generadas con wsimport a partir del WSDL del servidor central. Las comparten web y movil.</description>
+
+  <properties>
+    <maven.compiler.release>11</maven.compiler.release>
+  </properties>
+
+  <!-- Solo para compilar: en tiempo de ejecución las APIs las aporta jaxws-rt desde cada aplicación web -->
+  <dependencies>
+    <dependency>
+      <groupId>jakarta.xml.ws</groupId>
+      <artifactId>jakarta.xml.ws-api</artifactId>
+      <version>4.0.2</version>
+      <scope>provided</scope>
+    </dependency>
+    <dependency>
+      <groupId>jakarta.xml.bind</groupId>
+      <artifactId>jakarta.xml.bind-api</artifactId>
+      <version>4.0.2</version>
+      <scope>provided</scope>
+    </dependency>
+  </dependencies>
+</project>
